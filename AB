@@ -1,0 +1,4 @@
+cd C:\Users\39470\Desktop\hsc-grade
+git remote add origin https://github.com/XiaoQuehaha/hsc-grade.git
+git branch -M main
+git push -u origin main
